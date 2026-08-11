@@ -1,0 +1,6 @@
+id,listingId,buyerName,bidPrice,quantity,status
+1,1,AgriCorp Retail,28,200,Accepted
+2,1,Fresh Foods Cafe,30,100,Pending
+3,2,Local Wholesalers,32,500,Pending
+4,3,Snack Food Corp,22,1000,Accepted
+5,5,Purity Grains,80,500,Rejected

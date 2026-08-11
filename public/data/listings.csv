@@ -1,0 +1,6 @@
+id,title,farmer,category,price,unit,available,location,matchScore
+1,Fresh Organic Tomatoes,Kumar Farms,Vegetables,30,kg,500,Pollachi,96
+2,Premium Red Onions,Ravi Farms,Vegetables,35,kg,800,Erode,92
+3,High-grade Potatoes,Arun Farms,Vegetables,24,kg,1200,Coimbatore,89
+4,Green Chillies,Kumar Farms,Vegetables,60,kg,200,Pollachi,94
+5,Basmati Rice Grade-A,Deva Grains,Grains,85,kg,2000,Salem,85
